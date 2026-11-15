@@ -2,8 +2,7 @@ import java.util.Scanner;
 
 public class InsertionSort{
     void sort(int arr[]){
-        int n = arr.length();
-
+        int n = arr.length;
         for(int i = 1; i<n; ++i){
             int key = arr[i];
             int j = i-1;
@@ -14,17 +13,15 @@ public class InsertionSort{
             }
             arr[j+1] = key;
         }
-        arr[j+1] = key;
     }
-}
-
 static void printArray(int arr[]){
     int n = arr.length;
     for(int i = 0; i<n; ++i){
         System.out.print(arr[i]+" ");
+    }
     System.out.println();
     }
-    public static void main(String args[]){
+public static void main(String args[]){
     Scanner scn = new Scanner(System.in);
 
     System.out.print("Enter the number of elements: ");
