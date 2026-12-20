@@ -3,6 +3,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "StringFun",
+      "request": "launch",
+      "mainClass": "StringFun",
+      "projectName": "JavaPrograms_4874ac7f"
+    },
+    {
+      "type": "java",
       "name": "MergeSort",
       "request": "launch",
       "mainClass": "MergeSort",
